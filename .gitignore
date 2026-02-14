@@ -1,0 +1,4 @@
+# Ignore these files
+*.log
+*.tmp
+.DS_Store
